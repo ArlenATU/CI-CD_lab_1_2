@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.PathVariable;
 
 @FeignClient(
         name = "canalog-service",
-        url = "${catalog.service.url}"
+         url = "${catalog.service.url}"
 )
 
 public interface CatalogClient {
